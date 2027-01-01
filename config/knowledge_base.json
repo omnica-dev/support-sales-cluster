@@ -1,0 +1,187 @@
+{
+  "_comment": "RESKIN HERE: brand, pricing, catalog and KB entries. Every price the bots quote comes from this file. Seeded only with verified Omnica facts as of 2026-12-30. Do not add customers, testimonials, traction, or compliance certification claims.",
+  "brand": "Omnica",
+  "catalog": {
+    "as_of": "2026-12-30",
+    "built": 32,
+    "departments": [
+      "OmniMed",
+      "OmniManu",
+      "OmniTrack",
+      "OmniSafe",
+      "OmniAI",
+      "OmniFlow",
+      "R&D"
+    ],
+    "example_built_products": [
+      "OmniVisit Clinic",
+      "OmniVisit Home Care",
+      "AssetCheck",
+      "InvoiceChase",
+      "Vendor & BAA Tracker",
+      "VisitProof",
+      "Kept"
+    ],
+    "roadmap": 29
+  },
+  "contact_email": "asearerdev@gmail.com",
+  "entries": [
+    {
+      "answer": "Omnica publishes clear, no-surprises pricing: Starter Site $499, Business Site $749, Tool/App $999+ scoped in writing, Campaign Landing Page $249 ($149 bundled), Care Plans $49/$79/$99 per month, and tools run a 14-day pilot then $49/mo/location.",
+      "id": "pricing-overview",
+      "keywords": [
+        "price",
+        "pricing",
+        "cost",
+        "how much",
+        "quote"
+      ],
+      "title": "Clear, no-surprises pricing"
+    },
+    {
+      "answer": "As of 2026-12-30 the Omnica catalog lists 44 built offerings and 29 roadmap offerings across 7 departments: OmniMed, OmniManu, OmniTrack, OmniSafe, OmniAI, OmniFlow, and R&D. Roadmap items are labeled roadmap, not built.",
+      "id": "catalog-overview",
+      "keywords": [
+        "catalog",
+        "products",
+        "departments",
+        "what do you offer",
+        "offerings"
+      ],
+      "title": "Catalog size and departments"
+    },
+    {
+      "answer": "Example built products include OmniVisit Clinic, OmniVisit Home Care, AssetCheck, InvoiceChase, Vendor & BAA Tracker, VisitProof, and Kept. Ask Alonza for a demo of any specific one; this bot only describes what is in its knowledge base.",
+      "id": "example-products",
+      "keywords": [
+        "omnivisit",
+        "assetcheck",
+        "invoicechase",
+        "vendor",
+        "baa tracker",
+        "visitproof",
+        "kept",
+        "examples"
+      ],
+      "title": "Example built products"
+    },
+    {
+      "answer": "Tools run a 14-day pilot, then $49/mo/location if you continue. Scope for the pilot is agreed in writing before it starts.",
+      "id": "pilot",
+      "keywords": [
+        "pilot",
+        "trial",
+        "try",
+        "test drive"
+      ],
+      "title": "14-day tool pilot"
+    },
+    {
+      "answer": "Care Plans are $49, $79, or $99 per month depending on tier. Alonza confirms which tier fits your site or tool in writing before you commit.",
+      "id": "care-plans",
+      "keywords": [
+        "care plan",
+        "maintenance",
+        "updates",
+        "support plan"
+      ],
+      "title": "Care Plans"
+    },
+    {
+      "answer": "You can reach Alonza at asearerdev@gmail.com. Anything this bot cannot answer from its knowledge base is escalated to Alonza rather than guessed.",
+      "id": "contact",
+      "keywords": [
+        "contact",
+        "email",
+        "reach",
+        "talk to a human",
+        "human"
+      ],
+      "title": "Contact"
+    },
+    {
+      "answer": "Support requests here create a local ticket with a severity level and are escalated to Alonza. Please do not paste passwords, medical details, or financial details into chat — describe the problem in general terms instead.",
+      "id": "support-process",
+      "keywords": [
+        "support",
+        "help",
+        "broken",
+        "not working",
+        "error",
+        "issue",
+        "bug",
+        "down"
+      ],
+      "title": "How support works"
+    },
+    {
+      "answer": "Omnica does not claim compliance certification. Products are described honestly as compliance-ready architecture where applicable, and Alonza can discuss what your deployment, agreements, and policies would still need. This bot will escalate specifics to Alonza.",
+      "id": "compliance-honesty",
+      "keywords": [
+        "hipaa",
+        "compliant",
+        "compliance",
+        "certified",
+        "certification"
+      ],
+      "title": "Compliance wording"
+    }
+  ],
+  "limits": {
+    "max_token_estimate": 4000,
+    "max_turns": 12
+  },
+  "pricing": {
+    "business_site": {
+      "amount": 749,
+      "label": "Business Site",
+      "unit": "one-time"
+    },
+    "campaign_landing_page": {
+      "amount": 249,
+      "label": "Campaign Landing Page",
+      "unit": "one-time"
+    },
+    "campaign_landing_page_bundled": {
+      "amount": 149,
+      "label": "Campaign Landing Page (bundled)",
+      "unit": "one-time, when bundled"
+    },
+    "care_basic": {
+      "amount": 49,
+      "label": "Care Plan — Basic",
+      "unit": "per month"
+    },
+    "care_premium": {
+      "amount": 99,
+      "label": "Care Plan — Premium",
+      "unit": "per month"
+    },
+    "care_standard": {
+      "amount": 79,
+      "label": "Care Plan — Standard",
+      "unit": "per month"
+    },
+    "starter_site": {
+      "amount": 499,
+      "label": "Starter Site",
+      "unit": "one-time"
+    },
+    "tool_app": {
+      "amount": 999,
+      "label": "Tool/App",
+      "plus": true,
+      "unit": "one-time, scoped in writing"
+    },
+    "tool_monthly": {
+      "amount": 49,
+      "label": "Tool subscription",
+      "unit": "per month per location, after 14-day pilot"
+    },
+    "tool_pilot": {
+      "amount": 0,
+      "label": "Tool pilot",
+      "unit": "14-day pilot"
+    }
+  }
+}
